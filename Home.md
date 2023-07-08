@@ -1,4 +1,4 @@
-Welcome to the Kubernetes Labs!
+## Welcome to the Kubernetes Labs!
 
 We are excited to have you here and embark on your journey to learn Kubernetes. These labs are designed to provide you with hands-on resources and practical exercises to help you gain a solid understanding of Kubernetes, the leading container orchestration platform.
 
