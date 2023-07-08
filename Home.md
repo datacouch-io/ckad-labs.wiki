@@ -32,7 +32,7 @@ Now you're ready to dive into the Kubernetes labs and enhance your understanding
 
 ## Core Kubernetes
 
-- [Nodes](labs/nodes/README.md)
+- [Exploring Nodes with Kubectl]()
 - [Pods](labs/pods/README.md)
 - [Services](labs/services/README.md)
 - [Deployments](labs/deployments/README.md)
