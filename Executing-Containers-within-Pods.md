@@ -4,7 +4,7 @@ To define a Pod, you need a minimal YAML configuration that includes metadata an
 
 ### API specs
 
--   [Pod](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.20/#pod-v1-core)
+- [Pod](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.20/#pod-v1-core)
 
 <details> <summary>YAML overview</summary>
 
