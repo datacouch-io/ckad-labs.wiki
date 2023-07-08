@@ -4,15 +4,15 @@
 
 Two commonly used Kubectl commands are `get` and `describe`. These commands allow you to retrieve information about different objects. Let's focus on the nodes in your cluster:
 
-arduinoCopy code
-
-`kubectl get nodes`
+```code
+kubectl get nodes
+```
 
 > This command displays a table with basic information about the nodes in your cluster.
 
-sqlCopy code
-
-`kubectl  describe  nodes`
+```code
+kubectl  describe  nodes
+```
 
 > The `describe` command provides more detailed and readable information about the nodes.
 
@@ -20,15 +20,15 @@ sqlCopy code
 
 Kubectl offers built-in help functionality to assist you in navigating its commands and resources. You can use it to list all available commands or view details about a specific command:
 
-sqlCopy code
-
-`kubectl  --help  kubectl  get  --help`
+```code
+kubectl  --help  kubectl  get  --help 
+```
 
 Additionally, you can learn about Kubernetes resources by asking Kubectl to provide explanations:
 
-Copy code
-
-`kubectl explain node`
+```code
+kubectl explain node
+```
 
 ## Querying and Formatting Output
 
@@ -36,17 +36,17 @@ As you continue working with Kubectl, you'll often need to query and format the 
 
 Kubectl supports different output formats. Try displaying your node details in JSON format:
 
-arduinoCopy code
-
-`kubectl get node <your-node> -o json`
+```code
+kubectl get node <your-node> -o json
+```
 
 Refer to the help documentation to explore other available output formats.
 
 One useful feature is [JSON Path](https://kubernetes.io/docs/reference/kubectl/jsonpath/), a query language that allows you to extract specific fields from the JSON output. For example:
 
-arduinoCopy code
-
-`kubectl get node <your-node> -o jsonpath='{.status.capacity.cpu}'`
+```code
+kubectl get node <your-node> -o jsonpath='{.status.capacity.cpu}'
+```
 
 > This command retrieves the number of CPU cores associated with the specified node.
 
