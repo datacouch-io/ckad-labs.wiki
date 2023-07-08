@@ -67,6 +67,10 @@ Now you're ready to dive into the Kubernetes labs and enhance your understanding
 - [Connecting to Prometheus](./Grafana--and-Prometheus-connection)
 - [Dashboards - Graph](./Grafana-dashboards)
 
+## Observability
+- [Elasticsearch](./Storing-logs-in-Elasticsearch)
+- [Kibana](./Searching-logs-with-Kibana)
+
 ## Continuous Integration and Continuous Deployment (CI/CD)
 
 - [Image optimizing](labs/docker/README.md)
