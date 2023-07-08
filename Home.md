@@ -39,10 +39,10 @@ Now you're ready to dive into the Kubernetes labs and enhance your understanding
 
 ## Application Modelling
 
-- [ConfigMaps](labs/configmaps/README.md)
-- [Secrets](labs/secrets/README.md)
-- [PersistentVolumes](labs/persistentvolumes/README.md)
-- [Namespaces](labs/namespaces/README.md)
+- [ConfigMaps](./Configuring-Apps-with-ConfigMaps)
+- [Secrets](./Configuring-Apps-with-Secrets)
+- [PersistentVolumes](./Storing-Application-Data-with-PersistentVolumes)
+- [Namespaces](./Isolating-Workloads-with-Namespaces)
 
 ## Advanced Application Modelling
 
