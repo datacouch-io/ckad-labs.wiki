@@ -58,6 +58,15 @@ Now you're ready to dive into the Kubernetes labs and enhance your understanding
 - [Monitoring](labs/monitoring/README.md)
 - [Logging](labs/logging/README.md)
 
+## Prometheus
+- [Introduction](./Prometheus-%7C-Introduction)
+- [Timeseries](./PromQL---Selecting-timeseries-data)
+
+## Grafana
+- [Grafana & Prometheus](./Grafana-and-Prometheus)
+- [Connecting to Prometheus](./Grafana--and-Prometheus-connection)
+- [Dashboards - Graph](./Grafana-dashboards)
+
 ## Continuous Integration and Continuous Deployment (CI/CD)
 
 - [Image optimizing](labs/docker/README.md)
