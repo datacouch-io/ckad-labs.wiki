@@ -56,4 +56,4 @@ What happens if you execute the same command without specifying a node name?
 
 In Kubernetes, every object can be assigned labels, which are key-value pairs used to provide additional information about the object. Use Kubectl to find the labels associated with your node. This will help confirm the CPU architecture and operating system being used.
 
-> If you need assistance, refer to the [hints](../blob/main/labs/nodes/hints.md) or check the [solution](https://chat.openai.com/solution.md).
+> If you need assistance, refer to the [hints](../blob/main/labs/nodes/hints.md) or check the [solution](../blob/main/labs/nodes/solution.md).
