@@ -34,7 +34,7 @@ Now you're ready to dive into the Kubernetes labs and enhance your understanding
 
 - [Exploring Nodes with Kubectl](./Exploring-Nodes-with-Kubectl)
 - [Executing-Containers-within-Pods](./Executing-Containers-within-Pods)
-- [Services](labs/services/README.md)
+- [Services](./Networking-Pods-with-Services)
 - [Deployments](labs/deployments/README.md)
 
 ## Application Modelling
