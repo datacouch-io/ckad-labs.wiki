@@ -158,7 +158,7 @@ From the main menu select _Management...Stack Management_ and then click _Index 
 
 You'll see a screen like this:
 
-![](../blob/main/img/kibana-create-index-pattern.png)
+![kibana-create-index-pattern](https://github.com/datacouch-io/ckad-labs/assets/82901931/9b3b9455-6ea9-46e9-a9c4-802299790369)
 
 > You specify a _pattern_ for the index name, so you can search across one or more indices in a single query. 
 
@@ -178,7 +178,7 @@ Browse to the _Discover_ tab from the main menu. Your `logs-*` index pattern sho
 
 You'll see both documents with a graph showing the number of documents created over time:
 
-![](../blob/main/img/kibana-discover-logs.png)
+![kibana-discover-logs](https://github.com/datacouch-io/ckad-labs/assets/82901931/cfb96503-8b11-4dfe-8a42-e51abe55860a)
 
 Time to see if Kibana really is that easy to use :)
 
@@ -204,8 +204,6 @@ Or you can click _+ Add filter_:
 For numeric fields you can filter on a range of values. Click _+Add filter_ and select `document_id` `is between` - enter the range from start `21000000` to end `21500000`.
 
 You can easily build up a query to find documents of a certain type, within a certain ID range, containing certain terms in the log message:
-
-![](../blob/main/img/kibana-search-filter.png)
 
 ![kibana-search-filter](https://github.com/datacouch-io/ckad-labs/assets/82901931/d616cdf6-30b9-4df2-88c5-0d41629b0a41)
 
