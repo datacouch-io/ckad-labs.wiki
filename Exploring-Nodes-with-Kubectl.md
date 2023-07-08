@@ -1,5 +1,3 @@
-# Exploring Nodes with Kubectl
-
 [Kubectl](https://kubectl.docs.kubernetes.io/references/kubectl/) is a powerful command-line tool used to interact with a Kubernetes cluster. It provides various commands to deploy applications and manage objects within the cluster.
 
 ## Interacting with Nodes
