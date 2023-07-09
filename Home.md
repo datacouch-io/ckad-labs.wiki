@@ -46,17 +46,17 @@ Now you're ready to dive into the Kubernetes labs and enhance your understanding
 
 ## Advanced Application Modelling
 
-- [Role-based Access Control (RBAC)](labs/rbac/README.md)
-- [DaemonSets](labs/daemonsets/README.md)
-- [Ingress](labs/ingress/README.md)
-- [Jobs and CronJobs](labs/jobs/README.md)
-- [StatefulSets](labs/statefulsets/README.md)
+- [Role-based Access Control (RBAC)](./Role-Based-Access-Control)
+- [DaemonSets](./Running-Replicas-on-Every-Node-with-DaemonSets)
+- [Ingress](./Ingress)
+- [Jobs and CronJobs](./Running-One%E2%80%90off-Pods-with-Jobs-and-Recurring-Pods-with-CronJobs)
+- [StatefulSets](./Modelling-Stability-with-StatefulSets)
 
 ## Operations
 
-- [Production readiness](labs/productionizing/README.md)
-- [Monitoring](labs/monitoring/README.md)
-- [Logging](labs/logging/README.md)
+- [Production readiness](./Preparing-for-Production)
+- [Monitoring](./Monitoring-with-Prometheus-and-Grafana)
+- [Logging](./Centralized-Logging-with-Elasticsearch,-Fluentd-and-Kibana-(EFK))
 
 ## Prometheus
 - [Introduction](./Prometheus-%7C-Introduction)
@@ -73,20 +73,20 @@ Now you're ready to dive into the Kubernetes labs and enhance your understanding
 
 ## Continuous Integration and Continuous Deployment (CI/CD)
 
-- [Image optimizing](labs/docker/README.md)
-- [BuildKit](labs/buildkit/README.md)
-- [Helm](labs/helm/README.md)
-- [Rollouts](labs/rollouts/README.md)
-- [Jenkins](labs/jenkins/README.md)
+- [Image optimizing](./Docker-Image-Optimiziation)
+- [BuildKit](./Building-Docker-Images-with-BuildKit)
+- [Helm](./Packaging-and-Deploying-Apps-with-Helm)
+- [Rollouts](./Updates-with-Staged-Rollouts)
+- [Jenkins](./CI-CD-with-Jenkins)
 
 ## Network Policy
 
-- [NetworkPolicy](labs/networkpolicy/README.md)
-- [Admission](labs/admission/README.md)
-- [Operators](labs/operators/README.md)
+- [NetworkPolicy](./Securing-Traffic-with-Network-Policies)
+- [Admission](./Controlling-Admission)
+- [Operators](./Managing-Apps-with-Operators)
 
 ## Production Operations
 
-- [Clusters](labs/clusters/README.md)
-- [Affinity](labs/affinity/README.md)
-- [Tools](labs/tools/README.md)
+- [Clusters](./Kubernetes-Clusters)
+- [Affinity](./Scheduling-with-Pod-and-Node-Affinity)
+- [Tools](./Tools)
