@@ -215,7 +215,7 @@ Get some practice by deploying new RBAC rules so the ServiceAccount view in the 
 
 Oh - one more thing :) Mounting the ServiceAccount token in the Pod is  default behaviour but most app don't use the Kubernetes API server. It's a potential security issue so can you amend the sleep Pod so it doesn't have a token mounted.
 
-> Stuck? Try [hints](hints.md) or check the [solution](solution.md).
+> Stuck? Try [hints](../blob/main/labs/rbac/hints.md) or check the [solution](../blob/main/labs/rbac/solution.md).
 
 ___
 
@@ -224,7 +224,7 @@ ___
 <details>
   <summary>RBAC for Kubectl users</summary>
 
-Kubernetes integrates with other systems for end-user authentication, but in a dev setup you can create certificates for users and apply RBAC rules for them. This isn't day-to-day work, but if you're interested you can work through the exercises in [RBAC for Users](rbac-for-users.md).
+Kubernetes integrates with other systems for end-user authentication, but in a dev setup you can create certificates for users and apply RBAC rules for them. This isn't day-to-day work, but if you're interested you can work through the exercises in [RBAC for Users](../blob/main/labs/rbac/rbac-for-users.md).
 
 </details><br />
 
