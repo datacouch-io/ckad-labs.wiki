@@ -29,7 +29,7 @@ ___
 
 This is the standard web UI for the Kubernetes project:
 
-![](/img/tools-dashboard-pods.png)
+![tools-dashboard-pods](https://github.com/datacouch-io/ckad-labs/assets/82901931/858f91b1-366e-46b9-8c1c-458cc9617044)
 
 Deploy metrics server:
 
@@ -84,14 +84,13 @@ kubectl -n kubernetes-dashboard get secret rng-admin-user-token -o go-template="
 
 This SA doesn't have full permissions, so you can only edit in the `rng` namespace.
 
-![](/img/tools-dashboard-edit.png)
+![tools-dashboard-edit](https://github.com/datacouch-io/ckad-labs/assets/82901931/8f81a613-bf8a-4f40-b161-9bdb16f988be)
 
 ## K9s
 
 K9s is terminal-based GUI for navigating Kubernetes clusters: https://github.com/derailed/k9s#installation
 
-![](/img/tools-k9s-pods.png)
-
+![tools-k9s-pods](https://github.com/datacouch-io/ckad-labs/assets/82901931/43390cf5-291b-490f-b13b-7e96fedc4032)
 
 ```
 # Windows - you need to be an admin user
@@ -124,8 +123,7 @@ Switch resources:
 - :cm
 - :secrets - x to decode
 
-
-![](/img/tools-k9s-secret.png)
+![tools-k9s-secret](https://github.com/datacouch-io/ckad-labs/assets/82901931/ab509824-76e6-4677-8558-3cc629ff314b)
 
 Ctrl-C to exit
 
@@ -201,7 +199,7 @@ kubectl access-matrix --sa kubernetes-dashboard:rng-admin-user -n rng
 
 This is a great tool for notifying you about changes in your environment. You need admin access to a Slack workspace to set it up.
 
-![](/img/tools-kubewatch-slack.png)
+![tools-kubewatch-slack](https://github.com/datacouch-io/ckad-labs/assets/82901931/e391af31-4ad0-4eda-bec7-29625e7d0306)
 
 Slack - create new workspace, call the first channel lab-tools
 
