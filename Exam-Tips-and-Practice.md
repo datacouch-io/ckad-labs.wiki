@@ -6,6 +6,15 @@ The Certified Kubernetes App Developer (CKAD) exam is designed to validate your 
 
 The CKAD exam curriculum is divided into five general domains, each with a different weightage. Here's an overview of the domains and their respective weights on the exam:
 
+| DOMAIN                                              | WEIGHT |
+|-----------------------------------------------------|--------|
+| Application Design and Build                        | 20%    |
+| Application Deployment                              | 20%    |
+| Application Observability and Maintenance           | 15%    |
+| Application Environment, Configuration and Security | 25%    |
+| Services and Networking                             | 20%    |
+
+
 **1. Application Design and Build (20%):**
 
 * Understanding how to design and build applications that follow best practices for running on Kubernetes.
