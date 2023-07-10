@@ -89,3 +89,7 @@ Now you're ready to dive into the Kubernetes labs and enhance your understanding
 - [Clusters](./Kubernetes-Clusters)
 - [Affinity](./Scheduling-with-Pod-and-Node-Affinity)
 - [Tools](./Tools)
+
+## Exam Tips and Practice
+
+- [About CKAD program](./About-CKAD-program)
