@@ -1,6 +1,5 @@
-## Introduction
 
-The Certified Kubernetes App Developer (CKAD) exam is designed to validate your knowledge and skills in developing, deploying, and maintaining applications on Kubernetes clusters. It is an industry-recognized certification offered by the Cloud Native Computing Foundation (CNCF). The exam assesses your ability to work with Kubernetes resources, configure application environments, troubleshoot common issues, and more.
+![image](https://github.com/datacouch-io/ckad-labs/assets/82901931/41ea8eb3-15f5-42f6-bbad-67dcf39b89d3)
 
 ## CKAD Exam Format
 
