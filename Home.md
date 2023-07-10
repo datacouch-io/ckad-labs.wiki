@@ -47,7 +47,7 @@ Now you're ready to dive into the Kubernetes labs and enhance your understanding
 
 - [Role-based Access Control (RBAC)](./Role-Based-Access-Control)
 - [DaemonSets](./Running-Replicas-on-Every-Node-with-DaemonSets)
-- [Ingress](./Ingress)
+- [Ingress](./Ingress-on-Minikube-with-NGINX-Controller)
 - [Jobs and CronJobs](./Running-One%E2%80%90off-Pods-with-Jobs-and-Recurring-Pods-with-CronJobs)
 - [StatefulSets](./Modelling-Stability-with-StatefulSets)
 
