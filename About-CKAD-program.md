@@ -1,3 +1,6 @@
+
+![image](https://github.com/datacouch-io/ckad-labs/assets/82901931/753f093c-a183-4b1e-93bf-9223e2260cdf)
+
 The Certified Kubernetes App Developer (CKAD) program is a professional certification offered by the Cloud Native Computing Foundation (CNCF). It is designed to validate the knowledge and skills of developers in building, deploying, and maintaining applications on Kubernetes clusters.
 
 The CKAD certification program aims to address the growing demand for skilled professionals who can effectively work with Kubernetes, an open-source container orchestration platform. By obtaining the CKAD certification, developers can demonstrate their proficiency in designing and deploying cloud-native applications using Kubernetes.
