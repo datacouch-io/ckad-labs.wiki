@@ -100,3 +100,6 @@ You're now ready to dive into the Kubernetes labs and enhance your understanding
 - [Core Concepts](./Core-Concepts-(13%25))
 - [Multi‐Container Pods](./Multi%E2%80%90Container-Pods-(10%25))
 - [Observability](./Observability-(18%25))
+- [Pod Design](./Pod-Design-(20%25))
+- [Services and Networking](./Services-and-Networking-(13%25))
+- [State Persistence](./State-Persistence-(8%25))
