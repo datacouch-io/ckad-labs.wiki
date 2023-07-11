@@ -24,5 +24,3 @@ Here are some key points about the CKAD program:
 Obtaining the CKAD certification can benefit developers in several ways. It validates their expertise in Kubernetes application development, enhances their career prospects, and demonstrates their commitment to staying up-to-date with modern cloud-native technologies.
 
 Overall, the CKAD program provides a valuable opportunity for developers to gain recognition for their Kubernetes skills and differentiate themselves in the rapidly evolving field of cloud-native application development.
-
-Note: The information provided here is based on the current understanding of the CKAD program as of my knowledge cutoff in September 2021. It's always recommended to refer to the official CNCF website for the most up-to-date and accurate information regarding the CKAD certification program.
