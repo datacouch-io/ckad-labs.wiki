@@ -203,7 +203,6 @@ You can also visit `hello-world.info` in your browser.
 Create/Edit the existing `example-ingress.yaml` manifest and add the following lines at the end:
 
   ```code
-
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
@@ -226,10 +225,9 @@ spec:
             pathType: Prefix
             backend:
               service:
-                 name: web2
-                 port:
-                   number: 8080
-
+                name: web2
+                port:
+                  number: 8080
   ```
 
 Apply the changes:
