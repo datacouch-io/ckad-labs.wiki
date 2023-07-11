@@ -3,7 +3,7 @@
 
 ## CKAD Exam Format
 
-The CKAD exam curriculum is divided into five general domains, each with a different weightage. Here's an overview of the domains and their respective weights on the exam:
+The CKAD exam curriculum is divided into five general domains, each with a different weight. Here's an overview of the domains and their respective weights on the exam:
 
 | DOMAIN                                              | WEIGHT |
 |-----------------------------------------------------|--------|
