@@ -94,3 +94,6 @@ You're now ready to dive into the Kubernetes labs and enhance your understanding
 
 - [About CKAD program](./About-CKAD-program)
 - [CKAD Exam Format](./CKAD-Exam-Format)
+
+## CKAD Practice Questions
+- [Core Concepts](./Core-Concepts-(13%25))
