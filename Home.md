@@ -97,3 +97,5 @@ You're now ready to dive into the Kubernetes labs and enhance your understanding
 
 ## CKAD Practice Questions
 - [Core Concepts](./Core-Concepts-(13%25))
+- [Multi‐Container Pods](./Multi%E2%80%90Container-Pods-(10%25))
+- [Observability](./Observability-(18%25))
