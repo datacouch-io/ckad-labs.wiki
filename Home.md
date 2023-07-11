@@ -1,6 +1,6 @@
 ## Welcome to the Kubernetes Labs!
 
-We are excited to have you here and embark on your journey to learn Kubernetes. These labs are designed to provide you with hands-on resources and practical exercises to help you gain a solid understanding of Kubernetes, the leading container orchestration platform.
+We are excited to have you here to embark on your journey to learn Kubernetes. These labs are designed to provide you with hands-on resources and practical exercises to help you gain a solid understanding of Kubernetes, the leading open source container orchestration platform.
 
 Throughout these labs, you will have the opportunity to work with Kubernetes in a simulated environment, allowing you to experiment, explore, and deepen your knowledge of its key concepts and functionalities.
 
@@ -24,10 +24,10 @@ To effectively use the lab environment, make sure your system meets the followin
 
 ## Download your repo:
 * Open a terminal (PowerShell on Windows; any shell on Linux/macOS).
-* Run the following command: git clone https://github.com/datacouch-io/ckad-labs.git
-* Navigate to the cloned folder: `cd kubernetes`
+* Run the following command: `git clone https://github.com/datacouch-io/ckad-labs.git`
+* Navigate to the cloned folder: `cd ckad-labs`
 
-Now you're ready to dive into the Kubernetes labs and enhance your understanding of this powerful container orchestration platform. Enjoy the hands-on experience!
+You're now ready to dive into the Kubernetes labs and enhance your understanding of this powerful container orchestration platform. Enjoy the hands-on experience!
 
 ## Core Kubernetes
 
