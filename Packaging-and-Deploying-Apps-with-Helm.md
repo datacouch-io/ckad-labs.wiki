@@ -20,6 +20,8 @@ Helm uses the same context configuration as Kubectl to connect to your Kubernete
 
 The simple way, if you have a package manager installed:
 
+> Note Helm package is already installed in the machine
+
 ```
 # On Windows using Chocolatey:
 choco install kubernetes-helm
@@ -88,10 +90,22 @@ kubectl describe svc whoami-default-server
 
 > Two Pods are in the Service endpoints. The selector label comes from the release name, so a second release would not interfere with this one.
 
+Visit the Service via NodePort:
+
+```code
+minikube service whoami-default-server --url
+```
+
+The output should resemble the following:
+
+```
+http://192.168.49.2:30028
+```
+
 Try the app:
 
 ```
-curl localhost:30028
+curl 192.168.49.2:30028
 ```
 
 If you repeat the call you'll see responses load-balanced between Pods. The replica count and server mode are variables, currently using the default settings in the values file.
@@ -128,7 +142,7 @@ kubectl get pods -l component=server -L app
 Your new Service should be listening at the specified port:
 
 ```
-curl localhost:30038
+curl 192.168.49.2:30038
 ```
 
 ## Upgrade a release with custom values
@@ -162,7 +176,7 @@ helm upgrade whoami-custom --reuse-values --set serverMode=V labs/helm/charts/wh
 Try the app now:
 
 ```
-curl localhost:30038
+curl 192.168.49.2:30038
 ```
 
 Check the ReplicaSets for the custom install and you can see that Helm just makes changes to the Kubernetes objects - the Deployment got updated and it rolled out the change in the usual way:
@@ -196,7 +210,7 @@ kubectl get rs -l app=whoami-custom
 And the app is working with the "quiet" server mode:
 
 ```
-curl localhost:30038
+curl 192.168.49.2:30038
 ```
 
 ## Using chart repositories
@@ -259,7 +273,7 @@ List the Services to confirm the deployment:
 kubectl get svc -l app.kubernetes.io/instance=vweb
 ```
 
-> You should be able to browse to the app at http://localhost:30039. It's not very exciting.
+> You should be able to browse to the app at http://192.168.49.2:30039. It's not very exciting.
 
 Upgrades don't have to use a newer version. You can downgrade to the version `1.0.0` chart of this app, but it might not do what you think.
 
@@ -278,7 +292,7 @@ helm upgrade --reuse-values vweb kiamol/vweb --version 1.0.0
 
 </details><br/>
 
-> The "upgrade" works, but the v1 chart doesn't have a variable for the Service type, it's fixed as LoadBalancer. The app is still available at http://localhost:30039, but only if your cluster supports LoadBalancer services. 
+> The "upgrade" works, but the v1 chart doesn't have a variable for the Service type, it's fixed as LoadBalancer. The app is still available at http://192.168.49.2:30039, but only if your cluster supports LoadBalancer services. 
 
 ## Lab
 
